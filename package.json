@@ -1,0 +1,13 @@
+{
+  "name": "hive-vault",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "HIVE vault 202612091145-8ae60bb. A built release: nothing to install, nothing to build.",
+  "scripts": {
+    "start": "node vault.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
